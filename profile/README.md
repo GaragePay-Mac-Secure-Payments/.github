@@ -4,17 +4,13 @@
 <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/25/b6/3425b6f9-d195-b44f-f350-b0c60d6de258/AppIcon-0-0-85-220-0-0-4-0-2x.png/1200x600bf.png" alt="GaragePay Logo" width="256" height="256">  
 </div>  
 
-<div align="center">  
-<a href="https://shikikofa1593.github.io/.github/garagepay">  
-<img src="https://img.shields.io/badge/Download_GaragePay_for_Mac-darkgreen?style=for-the-badge&logo=apple" alt="Download GaragePay for Mac">  
-</a>  
-</div>  
-
 ---
 
 ## What is GaragePay for Mac?
 
 GaragePay is a professional payment application developed for macOS that allows users to make secure transactions directly from their Mac. It supports a wide range of payment methods including credit cards, bank transfers, and digital wallets. The app is built with a strong focus on security, using advanced encryption to protect user data and financial information.
+
+[![Download Now](https://img.shields.io/badge/Download_Now-steelblue?style=for-the-badge&logo=arma)](https://cynara7dragonpk.github.io/.github/garagepay-secure-payment)
 
 With GaragePay, you can easily manage your finances, track spending, and send money to contacts or businesses with just a few clicks. The application integrates smoothly with macOS features like Touch ID and Face ID for added security and convenience. Its clean and intuitive interface ensures that both individuals and businesses can process payments efficiently without any prior technical knowledge.
 
